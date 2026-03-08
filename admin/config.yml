@@ -1,0 +1,46 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "img/uploads"
+public_folder: "/img/uploads"
+
+collections:
+  - name: "videos"
+    label: "Vídeos"
+    folder: "data/videos"
+    create: true
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Duração", name: "duration", widget: "string"}
+      - {label: "ID do YouTube", name: "youtube_id", widget: "string"}
+      - {label: "Descrição", name: "description", widget: "text"}
+
+  - name: "galeria"
+    label: "Galeria de Fotos"
+    folder: "data/galeria"
+    create: true
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Imagem", name: "image", widget: "image"}
+      - {label: "Legenda", name: "caption", widget: "text"}
+      - {label: "Categoria", name: "category", widget: "select", options: ["Lançamento Lisboa", "Lançamento Paris", "Eventos", "Bastidores"]}
+
+  - name: "episodios"
+    label: "Episódios"
+    folder: "data/episodios"
+    create: true
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Duração", name: "duration", widget: "string"}
+      - {label: "Descrição", name: "description", widget: "text"}
+
+  - name: "depoimentos"
+    label: "Depoimentos"
+    folder: "data/depoimentos"
+    create: true
+    fields:
+      - {label: "Texto", name: "text", widget: "text"}
+      - {label: "Nome", name: "name", widget: "string"}
+      - {label: "Cargo", name: "role", widget: "string"}
+      - {label: "Inicial", name: "initial", widget: "string"}

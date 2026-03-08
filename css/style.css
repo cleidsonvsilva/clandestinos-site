@@ -1,0 +1,49 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --primary-color: #c9a962; --secondary-color: #2c2c2c; --text-color: #4a4a4a; --light-bg: #f9f9f9; }
+body { font-family: 'Inter', sans-serif; color: var(--text-color); line-height: 1.6; }
+h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--secondary-color); }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.navbar { position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.95); padding: 1rem 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.navbar .container { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: 'Playfair Display'; font-size: 1.5rem; font-weight: 700; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { text-decoration: none; color: var(--secondary-color); font-weight: 500; }
+.menu-toggle { display: none; }
+.hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #f5f5f5, #e8e8e8); padding: 100px 20px 60px; text-align: center; }
+.hero-subtitle { font-size: 1rem; color: var(--primary-color); text-transform: uppercase; letter-spacing: 3px; margin-bottom: 1rem; }
+.hero-title { font-size: 4rem; margin-bottom: 0.5rem; }
+.hero-author { font-size: 1.3rem; margin-bottom: 1.5rem; }
+.hero-description { max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; }
+.hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 1rem 2.5rem; border-radius: 50px; text-decoration: none; font-weight: 600; transition: all 0.3s; border: 2px solid transparent; }
+.btn-primary { background: var(--primary-color); color: white; }
+.btn-primary:hover { background: #b8984d; transform: translateY(-2px); }
+.btn-secondary { background: transparent; color: var(--secondary-color); border-color: var(--secondary-color); }
+.btn-secondary:hover { background: var(--secondary-color); color: white; }
+.section { padding: 80px 0; }
+.section-title { font-size: 2.5rem; text-align: center; margin-bottom: 1rem; }
+.section-subtitle { text-align: center; font-size: 1.1rem; margin-bottom: 3rem; }
+.about { background: white; }
+.videos { background: white; }
+.videos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.video-card { background: var(--light-bg); border-radius: 15px; overflow: hidden; }
+.video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; }
+.video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.video-info { padding: 1.5rem; }
+.gallery { background: var(--light-bg); }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.gallery-item { position: relative; border-radius: 15px; overflow: hidden; cursor: pointer; }
+.gallery-item img { width: 100%; height: 250px; object-fit: cover; }
+.gallery-caption { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white; padding: 2rem 1.5rem 1.5rem; }
+.podcast { background: white; }
+.episodes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.episode-card { background: var(--light-bg); padding: 2rem; border-radius: 15px; border-left: 4px solid var(--primary-color); }
+.author { background: var(--light-bg); }
+.author-content { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; }
+.buy { background: linear-gradient(135deg, var(--secondary-color), #1a1a1a); color: white; }
+.buy .section-title { color: white; }
+.buy-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 700px; margin: 3rem auto; }
+.buy-card { background: rgba(255,255,255,0.1); padding: 2.5rem; border-radius: 15px; text-align: center; }
+.buy-card h3 { color: white; margin-bottom: 1.5rem; }
+.footer { background: var(--secondary-color); color: white; text-align: center; padding: 2rem 0; }
+@media (max-width: 768px) { .nav-links { display: none; } .menu-toggle { display: block; font-size: 1.5rem; cursor: pointer; } .hero-title { font-size: 2.5rem; } .author-content { grid-template-columns: 1fr; } }
